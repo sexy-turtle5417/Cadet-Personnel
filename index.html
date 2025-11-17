@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="css/app.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadet Personnel</title>
+    <script defer type="module" src="/src/index.ts"></script>
+  </head>
+  <body class="bg-base-300 min-h-screen">
+    <div class="navbar bg-base-100 shadow-sm">
+      <a class="btn btn-ghost text-xl">Cadet Personnel</a>
+    </div>
+    <div class="grid place-items-center min-h-screen">
+      <div class="w-3/4 pl-10 pr-10 mt-10">
+        <div class="flex gap-3 h-80 bg-base-100 rounded-box p-3 shadow">
+          <div class="flex-2" id="lineChartContainer"></div>
+          <div class="flex-1" id="doughnutChartContainer"></div>
+        </div>
+      </div>
+      <div class="w-3/4">
+        <div>
+          <div class="p-10">
+            <div class="overflow-x-auto shadow rounded-box bg-base-100">
+              <table class="table">
+                <!-- head -->
+                <thead>
+                  <tr>
+                    <th></th>
+                    <th class="w-1/2">Name</th>
+                    <th class="text-right">Hours Attended</th>
+                    <th class="w-56">Remarks</th>
+                  </tr>
+                </thead>
+                <tbody id="table-body">
+                  <!-- row 1 -->
+                </tbody>
+              </table>
+            </div>
+            <div class="text-right mt-3">
+              <a href="" class="link link-info text-xs font-bold">SHOW ALL</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer
+      class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4 shadow"
+    >
+      <aside>
+        <p>Copyright © 2025 - All right reserved by Zulieta CORP</p>
+      </aside>
+    </footer>
+  </body>
+</html>
