@@ -34,4 +34,18 @@ export const data = [
     hoursAttended: 58,
     imageSource: "avatars\\Dinglasa.jpg",
   },
+  {
+    no: 4,
+    name: "CDT John Risen Dinglasa JR 3CL",
+    course: "Military Science 2",
+    hoursAttended: 25,
+    imageSource: "avatars\\Dinglasa.jpg",
+  },
+   {
+    no: 4,
+    name: "CDT John Risen Dinglasa JR 3CL",
+    course: "Military Science 2",
+    hoursAttended: 25,
+    imageSource: "avatars\\Dinglasa.jpg",
+  }
 ];

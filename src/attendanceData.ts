@@ -19,4 +19,5 @@ export const attendanceData = [
   { date: new Date("2025-07-25"), attendees: 398 },
   { date: new Date("2025-07-26"), attendees: 577 },
   { date: new Date("2025-07-27"), attendees: 538 },
+  { date: new Date("2025-07-27"), attendees: 492 },
 ] satisfies AttendanceData[];
